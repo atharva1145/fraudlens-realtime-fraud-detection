@@ -1,0 +1,17 @@
+package com.fraudlens.rules;
+
+public enum RuleOperator {
+    VELOCITY_COUNT_GT,
+    VELOCITY_AMOUNT_GT,
+    AMOUNT_GT,
+    AMOUNT_MULTIPLIER_GT,
+    NEW_DEVICE,
+    GEO_MISMATCH,
+    IMPOSSIBLE_TRAVEL,
+    BALANCE_DRAIN_RATIO,
+    HIGH_RISK_COUNTRY,
+    HIGH_RISK_MCC,
+    CARD_PCA_ANOMALY,
+    SHARED_DEVICE_RING,
+    MULE_FAN_IN
+}

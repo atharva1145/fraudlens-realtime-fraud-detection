@@ -1,0 +1,9 @@
+spring:
+  autoconfigure:
+    exclude: []
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+
+fraudlens:
+  kafka:
+    enabled: true

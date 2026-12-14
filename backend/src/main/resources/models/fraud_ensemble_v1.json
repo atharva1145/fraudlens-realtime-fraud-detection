@@ -1,0 +1,63 @@
+{
+  "modelName": "FraudLens-Sklearn-Calibrated-LogReg-v1",
+  "trainingSamples": 1400,
+  "holdoutRocAuc": 1.0,
+  "holdoutF1": 1.0,
+  "intercept": -4.703090892047183,
+  "features": [
+    {
+      "name": "log_amount",
+      "mean": 5.296720510901294,
+      "scale": 1.8126489805494712,
+      "weight": 0.9280054893698402
+    },
+    {
+      "name": "amount_to_avg_ratio",
+      "mean": 2.4102017086396472,
+      "scale": 4.3220987104020345,
+      "weight": 1.2676670245446673
+    },
+    {
+      "name": "drain_ratio",
+      "mean": 0.11598232526861357,
+      "scale": 0.2574416093234504,
+      "weight": 1.1351542092365092
+    },
+    {
+      "name": "is_transfer_or_cashout",
+      "mean": 0.19333333333333333,
+      "scale": 0.39491208585653037,
+      "weight": 0.2570064233036288
+    },
+    {
+      "name": "dest_zero_pattern",
+      "mean": 0.07714285714285714,
+      "scale": 0.26681798427897074,
+      "weight": 0.5940762497504894
+    },
+    {
+      "name": "unseen_device",
+      "mean": 0.16285714285714287,
+      "scale": 0.3692352825469831,
+      "weight": 0.7606532886359029
+    },
+    {
+      "name": "geo_mismatch",
+      "mean": 0.1419047619047619,
+      "scale": 0.3489524329382349,
+      "weight": 0.7334008100929055
+    },
+    {
+      "name": "recent_velocity_count",
+      "mean": 1.178095238095238,
+      "scale": 1.2871882204010412,
+      "weight": 0.9454328456233362
+    },
+    {
+      "name": "pca_anomaly_index",
+      "mean": 0.8334592682600415,
+      "scale": 1.7339042129782278,
+      "weight": 2.3039381049318832
+    }
+  ]
+}
